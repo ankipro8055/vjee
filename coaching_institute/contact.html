@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Vivekananda JEE Institute</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .contact-hero {
+            background: linear-gradient(rgba(11, 17, 32, 0.9), rgba(11, 17, 32, 0.8)), url('https://images.unsplash.com/photo-1596524430615-b46475ddff6e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') center/cover;
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin: 100px 0;
+        }
+
+        .contact-details {
+            background: #fff;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form {
+            background: #fff;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: #334155;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-family: inherit;
+            background: #f8fafc;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #D4AF37;
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+        }
+
+        .hours-table {
+            width: 100%;
+            margin-top: 30px;
+            border-collapse: collapse;
+        }
+
+        .hours-table td {
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f5f9;
+            color: #475569;
+        }
+
+        .hours-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .hours-table td:first-child {
+            font-weight: 600;
+            width: 40%;
+            color: #1e293b;
+        }
+
+        @media (max-width: 968px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">V</div>
+                    Vivekananda<span>JEE</span>
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="contact.html" class="btn">Enroll Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="contact-hero">
+        <div class="container">
+            <h1>Start Your Journey</h1>
+            <p style="font-size: 1.2rem; margin-top: 10px; opacity: 0.9;">Visit our campus or get in touch for
+                admissions.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="contact-container">
+
+            <!-- Contact Info -->
+            <div class="contact-details">
+                <h2 style="font-size: 2rem; margin-bottom: 20px;">Head Office</h2>
+                <div style="margin: 30px 0;">
+                    <p
+                        style="font-weight: 700; font-size: 1.2rem; color: #0f172a; font-family: 'Playfair Display', serif;">
+                        Vivekananda JEE Institute</p>
+                    <p style="color: #64748b; margin-top: 10px; line-height: 1.8;">
+                        3rd Floor, Saguna Morde,<br>
+                        Above IDBI Bank, Saguna More,<br>
+                        Camp, Danapur, Patna,<br>
+                        Bihar 801503
+                    </p>
+                </div>
+
+                <div style="margin: 30px 0;">
+                    <p style="font-weight: 600; color: #475569;">Direct Line:</p>
+                    <a href="tel:07488419165"
+                        style="color: #D4AF37; font-size: 1.5rem; font-weight: 700; text-decoration: none;">07488419165</a>
+                </div>
+
+                <h3 style="margin-top: 40px; font-size: 1.3rem;">Operating Hours</h3>
+                <table class="hours-table">
+                    <tr>
+                        <td>Monday</td>
+                        <td>9:00 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>9:00 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>9:00 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>9:00 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>9:00 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>9:00 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>9:00 AM – 7:00 PM</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2 style="font-size: 2rem; margin-bottom: 20px;">Admission Inquiry</h2>
+                <form
+                    onsubmit="event.preventDefault(); alert('Message sent successfully! We will contact you shortly.');">
+                    <div class="form-group">
+                        <label for="name">Student Name</label>
+                        <input type="text" id="name" placeholder="Enter full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="example@gmail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+91 9876543210" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">How can we help?</label>
+                        <textarea id="message" rows="5" placeholder="I am interested in JEE Mains/Advanced coaching..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Send Inquiry</button>
+                    <p style="text-align: center; margin-top: 15px; font-size: 0.85rem; color: #94a3b8;">We respect your
+                        privacy. No spam.</p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 Vivekananda JEE Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Vivekananda JEE Institute</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .courses-hero {
+            background: linear-gradient(rgba(11, 17, 32, 0.9), rgba(11, 17, 32, 0.8)), url('https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .courses-hero h1 {
+            color: #fff;
+            font-size: 3.5rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .course-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            background: white;
+            transition: transform 0.3s ease;
+            text-align: left;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .course-img {
+            height: 200px;
+            background-color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #cbd5e1;
+            font-size: 4rem;
+        }
+
+        .course-body {
+            padding: 30px;
+        }
+
+        .course-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            font-family: 'Playfair Display', serif;
+            color: #0f172a;
+        }
+
+        .course-desc {
+            color: #64748b;
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .course-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">V</div>
+                    Vivekananda<span>JEE</span>
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="btn">Enroll Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="courses-hero">
+        <div class="container">
+            <h1>Academic Programs</h1>
+            <p style="font-size: 1.2rem; margin-top: 10px; color: rgba(255,255,255,0.8);">Engineered for Toppers.
+                Designed for You.</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container" style="padding: 100px 0;">
+            <div class="features-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-img">
+                        <i class="fas fa-microchip" style="color: #64748b;"></i>
+                    </div>
+                    <div class="course-body">
+                        <span class="tag">Engineering</span>
+                        <h3 class="course-title">JEE Main & Advanced</h3>
+                        <p class="course-desc">Intensive preparation for IIT-JEE aspirants with regular tests, doubt
+                            clearing sessions, and personalized mentorship.</p>
+                        <div class="course-meta">
+                            <span style="font-weight: 500; color: #475569;">Duration: 2 Years</span>
+                            <a href="contact.html"
+                                style="color: #D4AF37; font-weight: 700; text-decoration: none;">Enquire &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-img">
+                        <i class="fas fa-heartbeat" style="color: #64748b;"></i>
+                    </div>
+                    <div class="course-body">
+                        <span class="tag" style="background: #fce7f3; color: #be185d;">Medical</span>
+                        <h3 class="course-title">NEET Medical</h3>
+                        <p class="course-desc">Comprehensive coaching for NEET connecting biology, physics, and
+                            chemistry concepts for medical aspirants.</p>
+                        <div class="course-meta">
+                            <span style="font-weight: 500; color: #475569;">Duration: 2 Years</span>
+                            <a href="contact.html"
+                                style="color: #D4AF37; font-weight: 700; text-decoration: none;">Enquire &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-img">
+                        <i class="fas fa-book-reader" style="color: #64748b;"></i>
+                    </div>
+                    <div class="course-body">
+                        <span class="tag" style="background: #dcfce7; color: #15803d;">Foundation</span>
+                        <h3 class="course-title">Foundation Course</h3>
+                        <p class="course-desc">For students of Class 8-10 to build a strong base for future competitive
+                            exams like Olympiads and NTSE.</p>
+                        <div class="course-meta">
+                            <span style="font-weight: 500; color: #475569;">Duration: 1 Year</span>
+                            <a href="contact.html"
+                                style="color: #D4AF37; font-weight: 700; text-decoration: none;">Enquire &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 Vivekananda JEE Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
